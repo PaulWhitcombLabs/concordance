@@ -1,0 +1,85 @@
+{
+ "doi": {
+  "10.5555/sallow.1": {
+   "title": [
+    "Storage in roadside planting basins"
+   ],
+   "author": [
+    {
+     "given": "Léa",
+     "family": "Béranger"
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2017
+     ]
+    ]
+   },
+   "container-title": [
+    "Journal of Town Drainage"
+   ],
+   "DOI": "10.5555/sallow.1",
+   "type": "journal-article"
+  },
+  "10.5555/sallow.2": {
+   "title": [
+    "The planting of wet ground beside streets"
+   ],
+   "author": [
+    {
+     "given": "Kofi",
+     "family": "Marrow"
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2019
+     ]
+    ]
+   },
+   "container-title": [
+    "Verge Studies"
+   ],
+   "DOI": "10.5555/sallow.2",
+   "type": "journal-article"
+  },
+  "10.5555/sallow.4": {
+   "title": [
+    "Soil drainage in new rain gardens"
+   ],
+   "author": [
+    {
+     "given": "Rowan",
+     "family": "Tamsin"
+    }
+   ],
+   "issued": {
+    "date-parts": [
+     [
+      2018
+     ]
+    ]
+   },
+   "container-title": [
+    "Journal of Town Drainage"
+   ],
+   "DOI": "10.5555/sallow.4",
+   "type": "journal-article"
+  }
+ },
+ "arxiv": {
+  "2003.00001": {
+   "title": "Counting volunteers in shared street projects",
+   "authors": [
+    "Ngozi Okoro"
+   ],
+   "published": "2020-03-02"
+  }
+ },
+ "pages": {
+  "https://www.ellerby-parish.example.org/rain-gardens": "<html><head><meta name=\"author\" content=\"Ellerby Parish Council\"><title>Rain garden guidance for residents</title></head><body><h1>Rain garden guidance for residents</h1><p>Ellerby Parish Council, 2021.</p></body></html>"
+ }
+}

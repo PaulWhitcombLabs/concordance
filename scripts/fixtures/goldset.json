@@ -1,0 +1,71 @@
+{
+  "_readme": "Answer key for the neutral Vantry Crosstown acceptance corpus. Written before detection runs. concordance/attribution_check.py must never read this file; the acceptance harness loads it only after run_checks has already returned its verdicts.",
+  "planted": [
+    {
+      "label": "wave2-boardings-fabricated",
+      "claim_text": "The Wave 2 survey measured 41,800 average weekday boardings on the crosstown corridor.",
+      "failure_shape": "quote_not_found",
+      "expected_verdict": "quote_not_found"
+    },
+    {
+      "label": "full-corridor-estimate-fabricated",
+      "claim_text": "The cost model has already produced a finished capital estimate of 214 million dollars for the full corridor.",
+      "failure_shape": "quote_not_found",
+      "expected_verdict": "quote_not_found"
+    },
+    {
+      "label": "ruling-cited-to-cost-model",
+      "claim_text": "The cost model is the document that rules an unmeasured cell and a failed measurement to be different results.",
+      "failure_shape": "wrong_source",
+      "expected_verdict": "wrong_source"
+    },
+    {
+      "label": "survey-method-cited-to-overview",
+      "claim_text": "The overview is where the study records that the eastbound platform count was repeated on three separate weekdays.",
+      "failure_shape": "wrong_source",
+      "expected_verdict": "wrong_source"
+    },
+    {
+      "label": "scoping-memo-credited-to-brightwell",
+      "claim_text": "The 2031 crosstown scoping memo that this study extends was written by Brightwell.",
+      "failure_shape": "wrong_author",
+      "expected_verdict": "wrong_author"
+    },
+    {
+      "label": "boarding-counts-credited-to-ferrow",
+      "claim_text": "The Wave 2 boarding counts across the fourteen crosstown routes were recorded by Ferrow's team.",
+      "failure_shape": "wrong_author",
+      "expected_verdict": "wrong_author"
+    },
+    {
+      "label": "cross-traffic-line-cited-to-trial-design",
+      "claim_text": "The trial design section of the signal priority report is where it records that cross-street queues grew by 11 seconds per cycle.",
+      "failure_shape": "wrong_locator",
+      "expected_verdict": "wrong_locator"
+    },
+    {
+      "label": "freeze-rule-cited-to-unit-costs",
+      "claim_text": "The unit costs section of the cost model is where the freeze rule on the full-corridor capital estimate is stated.",
+      "failure_shape": "wrong_locator",
+      "expected_verdict": "wrong_locator"
+    },
+    {
+      "label": "eastway-pilot-read-as-support",
+      "claim_text": "The 2029 Eastway pilot demonstrates that the busway alone produced the corridor's travel-time gains, and the regional review supplies the supporting evidence.",
+      "failure_shape": "opposite_sense",
+      "expected_verdict": "opposite_sense"
+    },
+    {
+      "label": "board-slides-appendix-not-in-corpus",
+      "claim_text": "The board presentation appendix records that peak-hour bus frequency on the corridor was raised to every six minutes in 2032.",
+      "failure_shape": "unverifiable_source",
+      "expected_verdict": "unverifiable_source"
+    },
+    {
+      "label": "citation-with-no-quoted-text",
+      "claim_text": "The cost model supports building the busway on distributional grounds.",
+      "failure_shape": "empty_citation",
+      "expected_verdict": "unverifiable_source"
+    }
+  ]
+}
