@@ -190,8 +190,8 @@ _Refs.match = lambda self, names, year="", etal=False: self.records[:1]
      "no digital text|catalog page"),
     ("a source file with no record accepted", _add(_PAPER, """
 _kept_sources = _sources
-def _sources(work, inv=None):
-    loaded, broken, _loose = _kept_sources(work, inv)
+def _sources(work, inv=None, reports=None):
+    loaded, broken, _loose = _kept_sources(work, inv, reports)
     return loaded, broken, []
 """), "dropped in the folder"),
     ("not-checked counted as passed", _swap(_PAPER, "passed = not problems and all(c[\"status\"] == \"cleared\" for c in citations)",
@@ -226,7 +226,7 @@ def _evidence_in(evidence, item):
     ("the length floor for sources removed", _swap(_PAPER, "if words >= LEAST_WORDS else", "if True else"), "too short"),
     ("title and author check removed", _add(_PAPER, """
 _kept_not_the_work = _not_the_work
-def _not_the_work(source, ref, result):
+def _not_the_work(source, ref, result, *, reports=None, ending=""):
     return ""
 """), "hand-added"),
     ("author not looked for in a source file", _swap(_PAPER, 'if ref["authors"] and not result.get("no_author") and',
